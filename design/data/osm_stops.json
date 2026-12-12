@@ -1,0 +1,3938 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-12T13:31:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 440098338,
+  "lat": 49.4297914,
+  "lon": 26.9804369,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Староміська",
+    "name:uk": "Вулиця Староміська",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252794,
+  "lat": 49.4040636,
+  "lon": 26.9887968,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Зелене господарство",
+    "name:uk": "Зелене господарство",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252795,
+  "lat": 49.4041436,
+  "lon": 26.9871235,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Зелене господарство",
+    "name:uk": "Зелене господарство",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252796,
+  "lat": 49.4054006,
+  "lon": 26.9897854,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Вул. Болбочана",
+    "name:uk": "Вул. Болбочана",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252797,
+  "lat": 49.4050267,
+  "lon": 26.9916945,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Вул. Болбочана",
+    "name:uk": "Вул. Болбочана",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252799,
+  "lat": 49.4043162,
+  "lon": 26.9817542,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Пожежне Депо",
+    "name:ru": "Пожарное Депо",
+    "name:uk": "Пожежне Депо",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252800,
+  "lat": 49.4045054,
+  "lon": 26.9818812,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Пожежне Депо",
+    "name:ru": "Пожарное Депо",
+    "name:uk": "Пожежне Депо",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252802,
+  "lat": 49.4061203,
+  "lon": 26.9774956,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Короленка",
+    "name:ru": "ул. Короленко",
+    "name:uk": "Короленка",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252803,
+  "lat": 49.4063859,
+  "lon": 26.9745830,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вул. Гоголя",
+    "name:ru": "ул. Гоголя",
+    "name:uk": "Вул. Гоголя",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252804,
+  "lat": 49.4072788,
+  "lon": 26.9687862,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вул. Купріна",
+    "name:ru": "ул. Куприна",
+    "name:uk": "Вул. Купріна",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252805,
+  "lat": 49.4078840,
+  "lon": 26.9688047,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вул. Купріна",
+    "name:ru": "ул. Куприна",
+    "name:uk": "Вул. Купріна",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252806,
+  "lat": 49.4089385,
+  "lon": 26.9690977,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Пам'яті Героїв",
+    "name:ru": "Памяти Героев",
+    "name:uk": "Пам'яті Героїв",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440252807,
+  "lat": 49.4091112,
+  "lon": 26.9694628,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Пам'яті Героїв",
+    "name:ru": "Памяти Героев",
+    "name:uk": "Пам'яті Героїв",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440368592,
+  "lat": 49.4295891,
+  "lon": 26.9798801,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Героїв Чорнобиля",
+    "name:uk": "Героїв Чорнобиля",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440368594,
+  "lat": 49.4275982,
+  "lon": 26.9817721,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ринок",
+    "name:uk": "Ринок",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440368596,
+  "lat": 49.4254786,
+  "lon": 26.9786161,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Торгівельний центр",
+    "name:ru": "Торговый Центр",
+    "name:uk": "Торгівельний центр",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440368598,
+  "lat": 49.4201836,
+  "lon": 26.9762543,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Філармонія",
+    "name:ru": "Филармония",
+    "name:uk": "Філармонія",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440368601,
+  "lat": 49.4185996,
+  "lon": 26.9751974,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Філармонія",
+    "name:ru": "Филармония",
+    "name:uk": "Філармонія",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440368602,
+  "lat": 49.4116674,
+  "lon": 26.9712034,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Дитяча лікарня",
+    "name:ru": "Детская Больница",
+    "name:uk": "Дитяча лікарня",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 440368604,
+  "lat": 49.4113814,
+  "lon": 26.9707268,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Дитяча лікарня",
+    "name:ru": "Детская Больница",
+    "name:uk": "Дитяча лікарня",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170224,
+  "lat": 49.4111677,
+  "lon": 26.9408819,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Катіон",
+    "name:uk": "Катіон",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170225,
+  "lat": 49.4119402,
+  "lon": 26.9401480,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Катіон",
+    "name:ru": "Катион",
+    "name:uk": "Катіон",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170226,
+  "lat": 49.4361502,
+  "lon": 26.9828418,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Вул. Зарічанська",
+    "name:ru": "ул. Заречанская",
+    "name:uk": "Вул. Зарічанська",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170227,
+  "lat": 49.4365852,
+  "lon": 26.9829113,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Молодіжний парк",
+    "name:uk": "Молодіжний парк",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170229,
+  "lat": 49.4434635,
+  "lon": 26.9875245,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Хмельницьклегкпром",
+    "name:uk": "Хмельницьклегкпром",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170232,
+  "lat": 49.4431355,
+  "lon": 26.9895169,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Хмельницьклегкпром",
+    "name:uk": "Хмельницьклегкпром",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170235,
+  "lat": 49.4419910,
+  "lon": 26.9943281,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Будинок друку",
+    "name:uk": "Будинок друку",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 454170237,
+  "lat": 49.4415526,
+  "lon": 26.9948580,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Поліклініка №2",
+    "name:uk": "Поліклініка №2",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170239,
+  "lat": 49.4403900,
+  "lon": 27.0007505,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Панаса Мирного",
+    "name:uk": "Панаса Мирного",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454170243,
+  "lat": 49.4561233,
+  "lon": 27.0063561,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Озерна",
+    "name:uk": "Озерна",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174937,
+  "lat": 49.4088610,
+  "lon": 26.9470430,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Новатор",
+    "name:uk": "Новатор",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174938,
+  "lat": 49.4084475,
+  "lon": 26.9476123,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Новатор",
+    "name:uk": "Новатор",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174940,
+  "lat": 49.4110961,
+  "lon": 26.9543422,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Молодіжна-Інститутська",
+    "name:ru": "Молодёжная-Институтская",
+    "name:uk": "Молодіжна-Інститутська",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174941,
+  "lat": 49.4109401,
+  "lon": 26.9531936,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Поліклініка №4",
+    "name:ru": "Поликлиника №4",
+    "name:uk": "Поліклініка №4",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174942,
+  "lat": 49.4092727,
+  "lon": 26.9600168,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Університет",
+    "name:ru": "Университет",
+    "name:uk": "Університет",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174943,
+  "lat": 49.4092291,
+  "lon": 26.9605375,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Університет",
+    "name:ru": "Университет",
+    "name:uk": "Університет",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174944,
+  "lat": 49.4066846,
+  "lon": 26.9656026,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Вул. Інститутська",
+    "name:ru": "ул. Институтская",
+    "name:uk": "Вул. Інститутська",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174945,
+  "lat": 49.4069801,
+  "lon": 26.9647155,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Вул. Інститутська",
+    "name:ru": "ул. Институтская",
+    "name:uk": "Вул. Інститутська",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174946,
+  "lat": 49.4057439,
+  "lon": 26.9660446,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Бібліотека ХНУ",
+    "name:uk": "Бібліотека ХНУ",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 454174947,
+  "lat": 49.4053653,
+  "lon": 26.9651781,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Бібліотека ХНУ",
+    "name:uk": "Бібліотека ХНУ",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 461991787,
+  "lat": 49.4089127,
+  "lon": 26.9925974,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Аптека",
+    "name:uk": "Аптека",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 461991789,
+  "lat": 49.4093012,
+  "lon": 26.9928371,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 467266486,
+  "lat": 49.4180240,
+  "lon": 27.0108965,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Залізничний вокзал",
+    "name:uk": "Залізничний вокзал",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 467266490,
+  "lat": 49.4178929,
+  "lon": 27.0109170,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Залізничний вокзал",
+    "name:uk": "Залізничний вокзал",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 467267462,
+  "lat": 49.4174636,
+  "lon": 27.0143569,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Автовокзал №2",
+    "name:uk": "Автовокзал №2",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 467267836,
+  "lat": 49.4169188,
+  "lon": 27.0145349,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Автовокзал №2",
+    "name:uk": "Автовокзал №2",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 467267841,
+  "lat": 49.4176389,
+  "lon": 27.0148622,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 467267871,
+  "lat": 49.4167624,
+  "lon": 27.0146835,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Автовокзал №2",
+    "name:uk": "Автовокзал №2",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472488257,
+  "lat": 49.4262763,
+  "lon": 26.9852401,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "realtime",
+    "highway": "bus_stop",
+    "name": "Поліклініка №1",
+    "name:ru": "Поликлиника №1",
+    "name:uk": "Поліклініка №1",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472488258,
+  "lat": 49.4264810,
+  "lon": 26.9845358,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "realtime",
+    "highway": "bus_stop",
+    "name": "Поліклініка №1",
+    "name:ru": "Поликлиника №1",
+    "name:uk": "Поліклініка №1",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472488259,
+  "lat": 49.4243480,
+  "lon": 26.9915278,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Музей проскурівського підпілля",
+    "name:ru": "Музей проскуровского подполья",
+    "name:uk": "Музей проскурівського підпілля",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472488260,
+  "lat": 49.4236266,
+  "lon": 26.9929063,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Музей проскурівського підпілля",
+    "name:ru": "Музей проскуровского подполья",
+    "name:uk": "Музей проскурівського підпілля",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472488261,
+  "lat": 49.4239163,
+  "lon": 26.9904666,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "ЦНТІ",
+    "name:ru": "ЦНТИ",
+    "name:uk": "ЦНТІ",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472488262,
+  "lat": 49.4212212,
+  "lon": 27.0011867,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Міська лікарня",
+    "name:uk": "Міська лікарня",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472488263,
+  "lat": 49.4210734,
+  "lon": 27.0012342,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Міська лікарня",
+    "name:uk": "Міська лікарня",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472494854,
+  "lat": 49.4365816,
+  "lon": 26.9843059,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Швейна фабрика",
+    "name:uk": "Швейна фабрика",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472494855,
+  "lat": 49.4213974,
+  "lon": 26.9843077,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "highway": "bus_stop",
+    "name": "Сквер ім. Шевченка",
+    "name:uk": "Сквер ім. Шевченка",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472494856,
+  "lat": 49.4216613,
+  "lon": 26.9888990,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "ЦУМ",
+    "name:uk": "ЦУМ",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472494857,
+  "lat": 49.4209848,
+  "lon": 26.9922270,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "highway": "bus_stop",
+    "name": "Вічний вогонь",
+    "name:ru": "Вечный огонь",
+    "name:uk": "Вічний вогонь",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 472494858,
+  "lat": 49.4227128,
+  "lon": 26.9782392,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Театр",
+    "name:uk": "Театр",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500899817,
+  "lat": 49.4317258,
+  "lon": 27.0246026,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Автовокзал №1",
+    "name:uk": "Автовокзал №1",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 632459608,
+  "lat": 49.4169010,
+  "lon": 26.9626419,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Речовий ринок",
+    "name:uk": "Речовий ринок",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 632459615,
+  "lat": 49.4173408,
+  "lon": 26.9609837,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Речовий ринок",
+    "name:ru": "Вещевой рынок",
+    "name:uk": "Речовий ринок",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 802420361,
+  "lat": 49.4167800,
+  "lon": 26.9744989,
+  "tags": {
+    "esr:code": "330625",
+    "esr:user": "330625",
+    "express:code": "2201250",
+    "int_name": "Kamjanezkyj Perejisd",
+    "name": "Кам'янецький Переїзд",
+    "name:ru": "Каменецкий Переезд",
+    "name:uk": "Кам'янецький Переїзд",
+    "network": "Укрзалізниця",
+    "network:en": "Ukrainian Railways",
+    "network:short": "УЗ",
+    "network:short:uk": "УЗ",
+    "network:short:uk-Latn": "UZ",
+    "network:uk": "Укрзалізниця",
+    "network:uk-Latn": "Ukrzaliznytsia",
+    "network:wikidata": "Q923337",
+    "operator": "Укрзалізниця",
+    "operator:en": "Ukrainian Railways",
+    "operator:short": "УЗ",
+    "operator:short:uk": "УЗ",
+    "operator:short:uk-Latn": "UZ",
+    "operator:uk": "Укрзалізниця",
+    "operator:uk-Latn": "Ukrzaliznytsia",
+    "operator:wikidata": "Q923337",
+    "public_transport": "platform",
+    "railway": "halt",
+    "station": "suburban",
+    "train": "yes",
+    "uic_ref": "2201250"
+  }
+},
+{
+  "type": "node",
+  "id": 1003111848,
+  "lat": 49.4351637,
+  "lon": 27.0142560,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Темп",
+    "name:uk": "Темп",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1003111990,
+  "lat": 49.4353366,
+  "lon": 27.0146759,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Темп",
+    "name:uk": "Темп",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1003112103,
+  "lat": 49.4117682,
+  "lon": 27.0026083,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Обласна Лікарня",
+    "name:uk": "Обласна Лікарня",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1019774891,
+  "lat": 49.4109367,
+  "lon": 26.9221991,
+  "tags": {
+    "esr:user": "330634",
+    "name": "Шаровечка",
+    "name:en": "Sharovechka",
+    "name:uk": "Шаровечка",
+    "network": "Укрзалізниця",
+    "network:en": "Ukrainian Railways",
+    "network:short": "УЗ",
+    "network:short:uk": "УЗ",
+    "network:short:uk-Latn": "UZ",
+    "network:uk": "Укрзалізниця",
+    "network:uk-Latn": "Ukrzaliznytsia",
+    "network:wikidata": "Q923337",
+    "operator": "Укрзалізниця",
+    "operator:en": "Ukrainian Railways",
+    "operator:short": "УЗ",
+    "operator:short:uk": "УЗ",
+    "operator:short:uk-Latn": "UZ",
+    "operator:uk": "Укрзалізниця",
+    "operator:uk-Latn": "Ukrzaliznytsia",
+    "operator:wikidata": "Q923337",
+    "public_transport": "platform",
+    "railway": "halt",
+    "station": "suburban",
+    "train": "yes",
+    "uic_ref": "2200782"
+  }
+},
+{
+  "type": "node",
+  "id": 1198419508,
+  "lat": 49.4232971,
+  "lon": 27.0043732,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Водопровідна",
+    "name:uk": "Вулиця Водопровідна",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1198419547,
+  "lat": 49.4229625,
+  "lon": 27.0038206,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Водопровідна",
+    "name:uk": "Вулиця Водопровідна",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1574613103,
+  "lat": 49.4139128,
+  "lon": 26.9465769,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Університет економіки та підприємництва",
+    "name:uk": "Університет економіки та підприємництва",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1628115747,
+  "lat": 49.4258874,
+  "lon": 26.9889993,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Пенсійний фонд",
+    "name:uk": "Пенсійний фонд",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1958347236,
+  "lat": 49.4227161,
+  "lon": 26.9956743,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Готель Поділля",
+    "name:ru": "Гостиница Подолье",
+    "name:uk": "Готель Поділля",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1976412838,
+  "lat": 49.3655253,
+  "lon": 26.8527499,
+  "tags": {
+    "esr:user": "333810",
+    "name": "Вовківці",
+    "name:de": "Wowkiwzi",
+    "name:en": "Vovkivtsi",
+    "name:ru": "Волковцы",
+    "name:uk": "Вовківці",
+    "network": "Укрзалізниця",
+    "network:en": "Ukrainian Railways",
+    "network:short": "УЗ",
+    "network:short:uk": "УЗ",
+    "network:short:uk-Latn": "UZ",
+    "network:uk": "Укрзалізниця",
+    "network:uk-Latn": "Ukrzaliznytsia",
+    "network:wikidata": "Q923337",
+    "operator": "Укрзалізниця",
+    "operator:en": "Ukrainian Railways",
+    "operator:short": "УЗ",
+    "operator:short:uk": "УЗ",
+    "operator:short:uk-Latn": "UZ",
+    "operator:uk": "Укрзалізниця",
+    "operator:uk-Latn": "Ukrzaliznytsia",
+    "operator:wikidata": "Q923337",
+    "public_transport": "platform",
+    "railway": "halt",
+    "station": "suburban",
+    "train": "yes",
+    "uic_ref": "2201158"
+  }
+},
+{
+  "type": "node",
+  "id": 1979018234,
+  "lat": 49.4028104,
+  "lon": 27.0587848,
+  "tags": {
+    "esr:user": "330719",
+    "express:code": "2200790",
+    "name": "Ракове",
+    "name:ru": "Раково",
+    "name:uk": "Ракове",
+    "network": "Укрзалізниця",
+    "network:en": "Ukrainian Railways",
+    "network:short": "УЗ",
+    "network:short:uk": "УЗ",
+    "network:short:uk-Latn": "UZ",
+    "network:uk": "Укрзалізниця",
+    "network:uk-Latn": "Ukrzaliznytsia",
+    "network:wikidata": "Q923337",
+    "operator": "Укрзалізниця",
+    "operator:en": "Ukrainian Railways",
+    "operator:short": "УЗ",
+    "operator:short:uk": "УЗ",
+    "operator:short:uk-Latn": "UZ",
+    "operator:uk": "Укрзалізниця",
+    "operator:uk-Latn": "Ukrzaliznytsia",
+    "operator:wikidata": "Q923337",
+    "public_transport": "platform",
+    "railway": "halt",
+    "station": "suburban",
+    "train": "yes",
+    "uic_ref": "2200790"
+  }
+},
+{
+  "type": "node",
+  "id": 2023731820,
+  "lat": 49.4301419,
+  "lon": 26.9802021,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Героїв Чорнобиля",
+    "name:uk": "Героїв Чорнобиля",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2030995012,
+  "lat": 49.4299028,
+  "lon": 26.9430150,
+  "tags": {
+    "bench": "yes",
+    "highway": "bus_stop",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2122784968,
+  "lat": 49.4206312,
+  "lon": 26.9617581,
+  "tags": {
+    "esr:user": "330653",
+    "name": "Речовий ринок",
+    "name:ru": "Вещевой рынок",
+    "name:uk": "Речовий ринок",
+    "network": "Укрзалізниця",
+    "network:en": "Ukrainian Railways",
+    "network:short": "УЗ",
+    "network:short:uk": "УЗ",
+    "network:short:uk-Latn": "UZ",
+    "network:uk": "Укрзалізниця",
+    "network:uk-Latn": "Ukrzaliznytsia",
+    "network:wikidata": "Q923337",
+    "operator": "Укрзалізниця",
+    "operator:en": "Ukrainian Railways",
+    "operator:short": "УЗ",
+    "operator:short:uk": "УЗ",
+    "operator:short:uk-Latn": "UZ",
+    "operator:uk": "Укрзалізниця",
+    "operator:uk-Latn": "Ukrzaliznytsia",
+    "operator:wikidata": "Q923337",
+    "public_transport": "platform",
+    "railway": "halt",
+    "station": "suburban",
+    "train": "yes",
+    "uic_ref": "2200490"
+  }
+},
+{
+  "type": "node",
+  "id": 2150283085,
+  "lat": 49.4402193,
+  "lon": 26.9998507,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Проспект Миру",
+    "name:uk": "Проспект Миру",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "timetable": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2150356672,
+  "lat": 49.4478974,
+  "lon": 27.0078984,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "description": "напрямок Центр",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Залізняка",
+    "name:uk": "Залізняка",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2153064412,
+  "lat": 49.3796776,
+  "lon": 27.1200087,
+  "tags": {
+    "alt_name": "Копистин",
+    "esr:user": "330795",
+    "name": "Копистин",
+    "name:ru": "Копыстын",
+    "name:uk": "Копистин",
+    "network": "Укрзалізниця",
+    "network:en": "Ukrainian Railways",
+    "network:short": "УЗ",
+    "network:short:uk": "УЗ",
+    "network:short:uk-Latn": "UZ",
+    "network:uk": "Укрзалізниця",
+    "network:uk-Latn": "Ukrzaliznytsia",
+    "network:wikidata": "Q923337",
+    "operator": "Укрзалізниця",
+    "operator:en": "Ukrainian Railways",
+    "operator:short": "УЗ",
+    "operator:short:uk": "УЗ",
+    "operator:short:uk-Latn": "UZ",
+    "operator:uk": "Укрзалізниця",
+    "operator:uk-Latn": "Ukrzaliznytsia",
+    "operator:wikidata": "Q923337",
+    "public_transport": "platform",
+    "railway": "halt",
+    "station": "suburban",
+    "train": "yes",
+    "uic_ref": "2200363"
+  }
+},
+{
+  "type": "node",
+  "id": 2320564228,
+  "lat": 49.4259171,
+  "lon": 27.1250535,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2421985515,
+  "lat": 49.4273162,
+  "lon": 27.0546203,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "local_ref": "Магазин Світанок",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2538356357,
+  "lat": 49.4501210,
+  "lon": 27.0105407,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Кармелюка",
+    "name:uk": "Кармелюка",
+    "passenger_information_display": "no",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2539609364,
+  "lat": 49.4510651,
+  "lon": 27.0108830,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Кармелюка",
+    "name:ru": "ул. Кармелюка",
+    "name:uk": "Кармелюка",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2552414989,
+  "lat": 49.4075810,
+  "lon": 26.9116395,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Кладовище",
+    "name:uk": "Кладовище",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2552414990,
+  "lat": 49.4081838,
+  "lon": 26.9145345,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Шаровечка",
+    "name:uk": "Шаровечка",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2552414991,
+  "lat": 49.4085454,
+  "lon": 26.9140490,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Шаровечка",
+    "name:uk": "Шаровечка",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2552414992,
+  "lat": 49.4124880,
+  "lon": 26.9372474,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "З-д Катіон",
+    "name:ru": "з-д Катион",
+    "name:uk": "З-д Катіон",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2556913759,
+  "lat": 49.4265115,
+  "lon": 26.9794568,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "realtime",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Торгівельний центр",
+    "name:ru": "Торговый центр",
+    "name:uk": "Торгівельний центр",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2556913792,
+  "lat": 49.4265906,
+  "lon": 26.9791085,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "realtime",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ощадбанк",
+    "name:de": "Oschtschadbank",
+    "name:en": "Oschadbank",
+    "name:hu": "Takarékbank",
+    "name:ru": "Ощадбанк",
+    "name:uk": "Ощадбанк",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2585325759,
+  "lat": 49.4139418,
+  "lon": 26.9456736,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Університет економіки та підприємництва",
+    "name:uk": "Університет економіки та підприємництва",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2585328876,
+  "lat": 49.4131685,
+  "lon": 26.9388342,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Катіон",
+    "name:uk": "Катіон",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2590565261,
+  "lat": 49.4260486,
+  "lon": 26.9883952,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Пенсійний фонд",
+    "name:uk": "Пенсійний фонд",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2590790469,
+  "lat": 49.4334927,
+  "lon": 26.9813846,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "realtime",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Оазис",
+    "name:uk": "Оазис",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2591155758,
+  "lat": 49.4058546,
+  "lon": 26.9545143,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Автопарк",
+    "name:uk": "Автопарк",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2794065843,
+  "lat": 49.4178873,
+  "lon": 26.9668320,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Героїв Чорнобиля",
+    "name:uk": "Героїв Чорнобиля",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2906079856,
+  "lat": 49.4427107,
+  "lon": 27.0022455,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ліцей",
+    "name:ru": "Лицей",
+    "name:uk": "Ліцей",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2906155403,
+  "lat": 49.4402867,
+  "lon": 26.9465264,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Термопластавтомат",
+    "name:uk": "Термопластавтомат",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2906155404,
+  "lat": 49.4403913,
+  "lon": 26.9457164,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Термопластавтомат",
+    "name:uk": "Термопластавтомат",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2906155405,
+  "lat": 49.4427127,
+  "lon": 26.9395412,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Алмаз",
+    "name:uk": "Алмаз",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2906158594,
+  "lat": 49.4382065,
+  "lon": 26.9516778,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Насолода",
+    "name:uk": "Насолода",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2906158595,
+  "lat": 49.4387218,
+  "lon": 26.9508770,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Насолода",
+    "name:uk": "Насолода",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2927517118,
+  "lat": 49.3816716,
+  "lon": 26.9415620,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2927517131,
+  "lat": 49.3818851,
+  "lon": 26.9507097,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2952114872,
+  "lat": 49.4176753,
+  "lon": 26.9387551,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2952114881,
+  "lat": 49.4178989,
+  "lon": 26.9384168,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2952141411,
+  "lat": 49.4126687,
+  "lon": 26.9398880,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Катіон",
+    "name:ru": "Катион",
+    "name:uk": "Катіон",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2958568815,
+  "lat": 49.4289380,
+  "lon": 26.9426577,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Костел",
+    "name:uk": "Костел"
+  }
+},
+{
+  "type": "node",
+  "id": 3204381642,
+  "lat": 49.3972755,
+  "lon": 27.0563724,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вул. Майборського",
+    "name:uk": "Вул. Майборського",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3204381643,
+  "lat": 49.3973689,
+  "lon": 27.0566663,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Майборського",
+    "name:uk": "Вулиця Майборського",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3204439285,
+  "lat": 49.4012436,
+  "lon": 27.0562453,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Школа №9",
+    "name:uk": "Школа №9",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3211250107,
+  "lat": 49.3930083,
+  "lon": 27.0060980,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3212375577,
+  "lat": 49.3981890,
+  "lon": 26.9606859,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Цегляний завод",
+    "name:uk": "Цегляний завод",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3212502946,
+  "lat": 49.4047836,
+  "lon": 26.9600507,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Хлібзавод",
+    "name:ru": "Хлебозавод",
+    "name:uk": "Хлібзавод",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3212502947,
+  "lat": 49.4054961,
+  "lon": 26.9555077,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3218710627,
+  "lat": 49.4017741,
+  "lon": 27.0552326,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Школа №9",
+    "name:uk": "Школа №9",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3218887500,
+  "lat": 49.3943737,
+  "lon": 27.0803882,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 3219040238,
+  "lat": 49.4239868,
+  "lon": 27.0599571,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3350645820,
+  "lat": 49.4388652,
+  "lon": 27.0029903,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Сілістра",
+    "name:en": "Selistra",
+    "name:ru": "Силистра",
+    "name:uk": "Сілістра",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3350646838,
+  "lat": 49.4388387,
+  "lon": 27.0039376,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Сілістра",
+    "name:en": "Silistra",
+    "name:ru": "Силистра",
+    "name:uk": "Сілістра",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3379273066,
+  "lat": 49.4327951,
+  "lon": 27.0042181,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Політехнічний коледж",
+    "name:uk": "Політехнічний коледж",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3379274243,
+  "lat": 49.4309949,
+  "lon": 27.0102941,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Ринок",
+    "name:uk": "Ринок",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3379274268,
+  "lat": 49.4332695,
+  "lon": 27.0135118,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Зарічанське відділення поліції",
+    "name:uk": "Зарічанське відділення поліції",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3379275215,
+  "lat": 49.4338265,
+  "lon": 27.0183613,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Дендропарк",
+    "name:en": "Dendropark",
+    "name:ru": "Дендропарк",
+    "name:uk": "Дендропарк",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3379276099,
+  "lat": 49.4372380,
+  "lon": 27.0086852,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Медтехніка",
+    "name:uk": "Медтехніка",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3439420361,
+  "lat": 49.4351945,
+  "lon": 27.0177950,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Дендропарк",
+    "name:uk": "Дендропарк",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3439518216,
+  "lat": 49.4300604,
+  "lon": 27.0270479,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Автовокзал",
+    "name:uk": "Автовокзал",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3770119100,
+  "lat": 49.4322787,
+  "lon": 27.0099080,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Автосалон",
+    "name:uk": "Автосалон",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4212499130,
+  "lat": 49.4174695,
+  "lon": 26.9901931,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4212499162,
+  "lat": 49.4178791,
+  "lon": 26.9901258,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4212500082,
+  "lat": 49.4131242,
+  "lon": 26.9932553,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4212500089,
+  "lat": 49.4128927,
+  "lon": 26.9931938,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4212502256,
+  "lat": 49.4152814,
+  "lon": 26.9885822,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Військова комендатура",
+    "name:uk": "Військова комендатура",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4227910042,
+  "lat": 49.4361289,
+  "lon": 26.9569728,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Олiмпiйська",
+    "name:uk": "Олiмпiйська",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4227969525,
+  "lat": 49.4355726,
+  "lon": 26.9587520,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Олiмпiйська",
+    "name:uk": "Олiмпiйська",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4279361899,
+  "lat": 49.4536489,
+  "lon": 27.0087400,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Школа №28",
+    "name:uk": "Школа №28",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4294350812,
+  "lat": 49.4345036,
+  "lon": 26.9914062,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вул. Перемоги",
+    "name:ru": "ул. Победы",
+    "name:uk": "Вул. Перемоги",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4294350813,
+  "lat": 49.4349841,
+  "lon": 26.9899065,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Вул. Перемоги",
+    "name:ru": "ул. Победы",
+    "name:uk": "Вул. Перемоги",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4345711093,
+  "lat": 49.4203796,
+  "lon": 27.0018392,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Міська лікарня",
+    "name:ru": "Городская больница",
+    "name:uk": "Міська лікарня",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4345735889,
+  "lat": 49.4334219,
+  "lon": 27.0201446,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Дендропарк",
+    "name:uk": "Дендропарк",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4476751388,
+  "lat": 49.4227628,
+  "lon": 26.9906230,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "ЦНТІ",
+    "name:ru": "ЦНТИ",
+    "name:uk": "ЦНТІ",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4477473083,
+  "lat": 49.4201303,
+  "lon": 26.9865355,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4643985889,
+  "lat": 49.4328610,
+  "lon": 26.9615658,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Аптека",
+    "name:uk": "Аптека",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4643986089,
+  "lat": 49.4331419,
+  "lon": 26.9616118,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Аптека",
+    "name:uk": "Аптека",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4853152225,
+  "lat": 49.4246069,
+  "lon": 26.9734287,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Гуманітарно-педагогічна академія",
+    "name:uk": "Гуманітарно-педагогічна академія",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5110493321,
+  "lat": 49.4123079,
+  "lon": 27.0029478,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Обласна лікарня",
+    "name:uk": "Обласна лікарня",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5227761396,
+  "lat": 49.4259842,
+  "lon": 27.0364246,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Яна",
+    "name:uk": "Яна",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5232947267,
+  "lat": 49.4271813,
+  "lon": 27.0341415,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Яна",
+    "name:uk": "Яна",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5542688933,
+  "lat": 49.4483679,
+  "lon": 27.0089976,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "description": "напрямок Озерна",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Залізняка",
+    "name:uk": "Залізняка",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5573353447,
+  "lat": 49.4328244,
+  "lon": 27.0260978,
+  "tags": {
+    "bus": "yes",
+    "description": "Vinnyts'ke Hwy, 23 29000 Khmelnytskyi Nástupiště/ Platform/ Платформа №1-3",
+    "highway": "bus_stop",
+    "name": "Flixbus (Центральний автовокзал)",
+    "name:uk": "Flixbus (Центральний автовокзал)",
+    "network": "Flixbus",
+    "network:wikidata": "Q15712258",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "website": "https://www.flixbus.ua/"
+  }
+},
+{
+  "type": "node",
+  "id": 5593892183,
+  "lat": 49.4327723,
+  "lon": 27.0548198,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5648348814,
+  "lat": 49.4056577,
+  "lon": 26.9034891,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5648348815,
+  "lat": 49.3985165,
+  "lon": 26.8617107,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5648349709,
+  "lat": 49.4009427,
+  "lon": 26.8739731,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Дачна",
+    "name:uk": "Дачна",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5648350192,
+  "lat": 49.4027104,
+  "lon": 26.8834149,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Мацьківці",
+    "name:uk": "Мацьківці",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5833251491,
+  "lat": 49.4152652,
+  "lon": 26.9527854,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Районна лікарня",
+    "name:uk": "Районна лікарня",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5833251492,
+  "lat": 49.4172715,
+  "lon": 26.9681609,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "За вимогою",
+    "name:uk": "За вимогою",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5833286686,
+  "lat": 49.4153473,
+  "lon": 26.9542056,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Районна лікарня",
+    "name:uk": "Районна лікарня",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5878739329,
+  "lat": 49.4375044,
+  "lon": 27.0070186,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Медтехніка",
+    "name:uk": "Медтехніка",
+    "passenger_information_display": "no",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5970522224,
+  "lat": 49.4385640,
+  "lon": 27.0456406,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "passenger_information_display": "no",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6063205205,
+  "lat": 49.4250600,
+  "lon": 27.0585686,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6173363388,
+  "lat": 49.4273843,
+  "lon": 26.8540106,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6173363389,
+  "lat": 49.4293016,
+  "lon": 26.8645722,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6173378586,
+  "lat": 49.4283570,
+  "lon": 26.8583652,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6402070815,
+  "lat": 49.4386650,
+  "lon": 27.0020033,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Сілістра",
+    "name:uk": "Сілістра",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6419201186,
+  "lat": 49.3943929,
+  "lon": 27.0486872,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Довженка",
+    "name:uk": "Вулиця Довженка",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6561028863,
+  "lat": 49.4328476,
+  "lon": 27.0010709,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Думка",
+    "name:uk": "Думка",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6561028864,
+  "lat": 49.4331310,
+  "lon": 26.9989609,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Думка",
+    "name:uk": "Думка",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6561028865,
+  "lat": 49.4327487,
+  "lon": 26.9968970,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Свободи",
+    "name:uk": "Вулиця Свободи",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6572733979,
+  "lat": 49.4291003,
+  "lon": 26.9927223,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Палац творчості",
+    "name:uk": "Палац творчості",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590633415,
+  "lat": 49.4309091,
+  "lon": 27.0276324,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6590687424,
+  "lat": 49.4255723,
+  "lon": 26.9658189,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Будівельників",
+    "name:uk": "Будівельників",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590687425,
+  "lat": 49.4259682,
+  "lon": 26.9650958,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Будівельників",
+    "name:uk": "Будівельників",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590687426,
+  "lat": 49.4251315,
+  "lon": 26.9705574,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Гуманітарно-педагогічна академія",
+    "name:uk": "Гуманітарно-педагогічна академія",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590862885,
+  "lat": 49.4324982,
+  "lon": 27.0085618,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Автосалон",
+    "name:uk": "Автосалон",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590862886,
+  "lat": 49.4335185,
+  "lon": 26.9955875,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Управління поліції",
+    "name:uk": "Управління поліції",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590862887,
+  "lat": 49.4365011,
+  "lon": 26.9851909,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Швейна фабрика",
+    "name:uk": "Швейна фабрика",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6590862911,
+  "lat": 49.4283088,
+  "lon": 26.9917480,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Палац Творчості",
+    "name:uk": "Палац Творчості",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590862912,
+  "lat": 49.4230005,
+  "lon": 26.9957742,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Готель Поділля",
+    "name:ru": "Гостиница Подолье",
+    "name:uk": "Готель Поділля",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6590862915,
+  "lat": 49.4203341,
+  "lon": 27.0041089,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Кондитерська фабрика",
+    "name:ru": "Кондитерская фабрика",
+    "name:uk": "Кондитерська фабрика",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834158,
+  "lat": 49.4569772,
+  "lon": 27.0057016,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Озерна",
+    "name:uk": "Озерна",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834159,
+  "lat": 49.4543700,
+  "lon": 27.0084502,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Школа №28",
+    "name:uk": "Школа №28",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834163,
+  "lat": 49.4511442,
+  "lon": 27.0114884,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Агора",
+    "name:uk": "Агора",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834169,
+  "lat": 49.4541606,
+  "lon": 27.0136506,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834170,
+  "lat": 49.4541100,
+  "lon": 27.0135311,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834171,
+  "lat": 49.4569150,
+  "lon": 27.0159870,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Три ведмеді",
+    "name:uk": "Три ведмеді",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834172,
+  "lat": 49.4437762,
+  "lon": 27.0033303,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ліцей",
+    "name:ru": "Лицей",
+    "name:uk": "Ліцей",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834173,
+  "lat": 49.4327976,
+  "lon": 27.0040735,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Політехнічний коледж",
+    "name:uk": "Політехнічний коледж",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834174,
+  "lat": 49.4329961,
+  "lon": 27.0132447,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Зарічанське відділення поліції",
+    "name:uk": "Зарічанське відділення поліції",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6594834175,
+  "lat": 49.4466201,
+  "lon": 27.0202341,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Перший парковий",
+    "name:uk": "Перший парковий",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837133,
+  "lat": 49.4302119,
+  "lon": 27.0260253,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837135,
+  "lat": 49.4250564,
+  "lon": 27.0224242,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837140,
+  "lat": 49.4187523,
+  "lon": 27.0182822,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837141,
+  "lat": 49.4176131,
+  "lon": 27.0172402,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837142,
+  "lat": 49.4322392,
+  "lon": 27.0329330,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837143,
+  "lat": 49.4318049,
+  "lon": 27.0334279,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837144,
+  "lat": 49.4338096,
+  "lon": 27.0425179,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837145,
+  "lat": 49.4340748,
+  "lon": 27.0425126,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837146,
+  "lat": 49.4377215,
+  "lon": 27.0513124,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837147,
+  "lat": 49.4375973,
+  "lon": 27.0512819,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837148,
+  "lat": 49.4318027,
+  "lon": 27.0542077,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837149,
+  "lat": 49.4269644,
+  "lon": 27.0477959,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Економ",
+    "name:uk": "Економ",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837151,
+  "lat": 49.4260966,
+  "lon": 27.0418969,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Перехрестя",
+    "name:uk": "Перехрестя",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837152,
+  "lat": 49.4262374,
+  "lon": 27.0429489,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Перехрестя",
+    "name:uk": "Перехрестя",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837153,
+  "lat": 49.4254932,
+  "lon": 27.0576753,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837157,
+  "lat": 49.4204291,
+  "lon": 27.0707911,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 6596837165,
+  "lat": 49.4221408,
+  "lon": 27.0660354,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7223017121,
+  "lat": 49.4057044,
+  "lon": 26.9546583,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Автопарк",
+    "name:uk": "Автопарк",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7230426978,
+  "lat": 49.4195745,
+  "lon": 27.0015353,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "highway": "bus_stop",
+    "name": "Академія",
+    "name:uk": "Академія",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7238273175,
+  "lat": 49.4385680,
+  "lon": 26.9508603,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Насолода",
+    "name:uk": "Насолода",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7239025826,
+  "lat": 49.4217594,
+  "lon": 26.9831452,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Сквер ім. Шевченка",
+    "name:uk": "Сквер ім. Шевченка",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7325481085,
+  "lat": 49.4213389,
+  "lon": 26.9842365,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Сквер ім. Шевченка",
+    "name:uk": "Сквер ім. Шевченка",
+    "public_transport": "stop_position",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7331741563,
+  "lat": 49.4239197,
+  "lon": 26.9905245,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "ЦНТІ",
+    "name:uk": "ЦНТІ",
+    "public_transport": "stop_position",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7391555560,
+  "lat": 49.4271189,
+  "lon": 27.0473677,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Економ",
+    "name:uk": "Економ",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 7391555561,
+  "lat": 49.4276477,
+  "lon": 27.0540599,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7942114185,
+  "lat": 49.3929341,
+  "lon": 26.9561718,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Хмельничанка",
+    "name:uk": "Хмельничанка",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 8213967736,
+  "lat": 49.3972095,
+  "lon": 27.1424672,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9041344517,
+  "lat": 49.4349881,
+  "lon": 27.0691365,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9041344519,
+  "lat": 49.4341407,
+  "lon": 27.0673426,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9041344617,
+  "lat": 49.4307602,
+  "lon": 27.0651710,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 9628374033,
+  "lat": 49.4295134,
+  "lon": 26.9624527,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Паркова",
+    "name:uk": "Паркова",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9628374034,
+  "lat": 49.4308476,
+  "lon": 26.9623223,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Паркова",
+    "name:uk": "Паркова",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9726847248,
+  "lat": 49.3946911,
+  "lon": 27.0486456,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Довженка",
+    "name:uk": "Вулиця Довженка",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9726847249,
+  "lat": 49.4561601,
+  "lon": 27.0064486,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Озерна",
+    "name:uk": "Озерна",
+    "public_transport": "stop_position",
+    "share_taxi": "yes",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9870332380,
+  "lat": 49.3940657,
+  "lon": 27.0544622,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9923943954,
+  "lat": 49.4521460,
+  "lon": 26.9269538,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 10180803938,
+  "lat": 49.3899902,
+  "lon": 27.1820519,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11410736942,
+  "lat": 49.4302351,
+  "lon": 27.0092370,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ринок",
+    "name:uk": "Ринок",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11413280296,
+  "lat": 49.4204817,
+  "lon": 26.9939123,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "highway": "bus_stop",
+    "name": "Стадіон «Поділля»",
+    "name:uk": "Стадіон «Поділля»",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11428937093,
+  "lat": 49.4055700,
+  "lon": 26.9905927,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Вул. Болбочана",
+    "name:uk": "Вул. Болбочана",
+    "public_transport": "platform",
+    "shelter": "no",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11451784827,
+  "lat": 49.4295268,
+  "lon": 26.9625765,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Паркова",
+    "name:uk": "Паркова",
+    "public_transport": "stop_position",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11451784828,
+  "lat": 49.4308491,
+  "lon": 26.9621904,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Паркова",
+    "name:uk": "Паркова",
+    "public_transport": "stop_position",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11451820512,
+  "lat": 49.4435349,
+  "lon": 26.9387493,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Алмаз",
+    "name:uk": "Алмаз",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11452021612,
+  "lat": 49.4070952,
+  "lon": 27.0279452,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Укрелектроапарат",
+    "name:uk": "Укрелектроапарат",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11452021613,
+  "lat": 49.4073518,
+  "lon": 27.0272854,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Укрелектроапарат",
+    "name:uk": "Укрелектроапарат",
+    "public_transport": "platform",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11452021615,
+  "lat": 49.4072433,
+  "lon": 27.0272423,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Укрелектроапарат",
+    "name:uk": "Укрелектроапарат",
+    "public_transport": "stop_position",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11452021616,
+  "lat": 49.4071484,
+  "lon": 27.0279513,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Укрелектроапарат",
+    "name:uk": "Укрелектроапарат",
+    "public_transport": "stop_position",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11459112183,
+  "lat": 49.4192318,
+  "lon": 26.9985978,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "highway": "bus_stop",
+    "name": "Вулиця Проскурівська",
+    "name:uk": "Вулиця Проскурівська",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11462749388,
+  "lat": 49.4238971,
+  "lon": 27.0067162,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Старокостянтинівське шосе",
+    "name:uk": "Старокостянтинівське шосе",
+    "public_transport": "platform",
+    "request_stop": "yes",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11618371485,
+  "lat": 49.4079403,
+  "lon": 26.9506076,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Поліклініка #4",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11736410928,
+  "lat": 49.4264678,
+  "lon": 26.9789646,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ощадбанк",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11862288341,
+  "lat": 49.4071144,
+  "lon": 26.9685822,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Вул. Купріна",
+    "name:ru": "ул. Куприна",
+    "name:uk": "Вул. Купріна",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11896639133,
+  "lat": 49.4248318,
+  "lon": 27.0044406,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Старокостянтинівське шосе",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11896639134,
+  "lat": 49.4247283,
+  "lon": 27.0043637,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Старокостянтинівське шосе",
+    "public_transport": "stop_position",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11921870265,
+  "lat": 49.4218511,
+  "lon": 26.9832564,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Сквер ім. Шевченка",
+    "public_transport": "stop_position",
+    "shelter": "yes",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12000680449,
+  "lat": 49.4123791,
+  "lon": 27.0143629,
+  "tags": {
+    "name": "Загот Зерно",
+    "name:uk": "Загот Зерно",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12498026885,
+  "lat": 49.3603744,
+  "lon": 27.0128378,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12498026891,
+  "lat": 49.3608896,
+  "lon": 27.0055990,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502172600,
+  "lat": 49.3401410,
+  "lon": 26.8861303,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217901,
+  "lat": 49.3437526,
+  "lon": 26.8947806,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217902,
+  "lat": 49.3409065,
+  "lon": 26.8818175,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217903,
+  "lat": 49.3440024,
+  "lon": 26.8817221,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217904,
+  "lat": 49.3457514,
+  "lon": 26.8750624,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217905,
+  "lat": 49.3471236,
+  "lon": 26.8689127,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217906,
+  "lat": 49.3501953,
+  "lon": 26.8682984,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217907,
+  "lat": 49.3591857,
+  "lon": 26.8664482,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217908,
+  "lat": 49.3615296,
+  "lon": 26.8709544,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12502217909,
+  "lat": 49.3632586,
+  "lon": 26.8746013,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12530873013,
+  "lat": 49.4277465,
+  "lon": 27.0241723,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13271109033,
+  "lat": 49.4308141,
+  "lon": 27.0754066,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13271109034,
+  "lat": 49.4329075,
+  "lon": 27.0725739,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 14192221589,
+  "lat": 49.3335484,
+  "lon": 26.8592410,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+}
+
+  ]
+}
