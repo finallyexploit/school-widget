@@ -144,41 +144,23 @@
             android:textColor="#99FFFFFF"
             android:textSize="10.5sp" />
 
-        <LinearLayout
+        <TextView
+            android:id="@+id/note"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:orientation="horizontal">
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text=""
+            android:textColor="#B3FFFFFF"
+            android:textSize="11sp" />
 
-            <TextView
-                android:id="@+id/dots_done"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:includeFontPadding="false"
-                android:letterSpacing="0.22"
-                android:text=""
-                android:textColor="#5CFFFFFF"
-                android:textSize="13sp" />
-
-            <TextView
-                android:id="@+id/dots_now"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:includeFontPadding="false"
-                android:letterSpacing="0.22"
-                android:text=""
-                android:textColor="#FFE5484D"
-                android:textSize="13sp" />
-
-            <TextView
-                android:id="@+id/dots_next"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:includeFontPadding="false"
-                android:letterSpacing="0.22"
-                android:text=""
-                android:textColor="#2EFFFFFF"
-                android:textSize="13sp" />
-        </LinearLayout>
+        <ImageView
+            android:id="@+id/strip"
+            android:layout_width="match_parent"
+            android:layout_height="13dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="@null"
+            android:scaleType="fitXY" />
     </LinearLayout>
 </FrameLayout>

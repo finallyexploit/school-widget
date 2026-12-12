@@ -12,6 +12,7 @@ data class WidgetModel(
     val date: String,
     val status: String,
     val timing: String,
+    val note: String,
     val weather: String,
     val accent: Int,
     val background: Int,
@@ -19,6 +20,8 @@ data class WidgetModel(
     val done: Int,
     val current: Boolean,
     val upcoming: Int,
+    val lessonBlocks: List<Pair<Int, Int>>,
+    val nowMinute: Int,
     val transportMain: String,
     val transportSub: String,
     val transportUrgent: Boolean
@@ -50,6 +53,7 @@ object ModelBuilder {
             date = dateLabel(ctx, date),
             status = statusLine(ctx, lessons, minute),
             timing = timingLine(ctx, date, lessons, minute, departure, travel, prep),
+            note = noteLine(ctx, date, lessons),
             weather = weather?.summary(ctx) ?: "",
             accent = Palette.text(date.dayOfWeek.value),
             background = Palette.background(date.dayOfWeek.value),
@@ -57,6 +61,8 @@ object ModelBuilder {
             done = lessons.count { minute >= it.end },
             current = lessons.any { minute >= it.start && minute < it.end },
             upcoming = lessons.count { minute < it.start },
+            lessonBlocks = lessons.map { it.start to it.end },
+            nowMinute = minute,
             transportMain = arrivals.getOrNull(0)?.let {
                 it.title + " \u00B7 " + S.duration(ctx, it.minutes)
             } ?: "",
@@ -71,6 +77,17 @@ object ModelBuilder {
         val locale = context.resources.configuration.locales[0]
         val text = date.format(DateTimeFormatter.ofPattern("d MMM", locale))
         return text.uppercase(locale).replace(".", "")
+    }
+
+    private fun noteLine(context: Context, date: LocalDate, lessons: List<Lesson>): String {
+        if (lessons.isNotEmpty()) return ""
+        val next = nextSchoolDay(context, date) ?: return ""
+        val count = Schedule.forDay(context, next.date.dayOfWeek.value).size
+        return context.getString(
+            R.string.note_next_day,
+            S.dayShort(context, next.date.dayOfWeek.value),
+            count
+        )
     }
 
     private fun statusLine(context: Context, lessons: List<Lesson>, minute: Int): String {

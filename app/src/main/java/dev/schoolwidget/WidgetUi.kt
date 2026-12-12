@@ -24,12 +24,14 @@ object WidgetUi {
         views.setTextViewText(R.id.date, model.date)
         views.setTextViewText(R.id.status, model.status)
         views.setTextViewText(R.id.depart, model.timing)
+        views.setTextViewText(R.id.note, model.note)
+        views.setViewVisibility(R.id.note, if (model.note.isBlank()) View.GONE else View.VISIBLE)
         views.setTextViewText(R.id.weather, model.weather)
         views.setTextColor(R.id.day, model.accent)
-        views.setTextColor(R.id.dots_now, model.accent)
-        views.setTextViewText(R.id.dots_done, "\u2022".repeat(model.done))
-        views.setTextViewText(R.id.dots_now, if (model.current) "\u2022" else "")
-        views.setTextViewText(R.id.dots_next, "\u2022".repeat(model.upcoming))
+        views.setImageViewBitmap(
+            R.id.strip,
+            Timeline.lessons(model.lessonBlocks, model.nowMinute, model.accent)
+        )
 
         if (model.transportMain.isNotEmpty()) {
             views.setTextViewText(R.id.tr_main, model.transportMain)

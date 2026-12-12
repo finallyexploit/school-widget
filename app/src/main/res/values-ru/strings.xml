@@ -137,4 +137,5 @@
     <string name="week_short_fri">пт</string>
     <string name="week_short_sat">сб</string>
     <string name="week_short_sun">вс</string>
+    <string name="note_next_day">следующий учебный день — %1$s · %2$d уроков</string>
 </resources>
